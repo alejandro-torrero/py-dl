@@ -1,4 +1,4 @@
-# py-dl
+# Python Deep learning
 
 This repository holds the jupyter notebooks and pdf notes that I've made as part of studyng deep learning. it also contains some remainders of Python that perhaps simple, are still useful.
 
